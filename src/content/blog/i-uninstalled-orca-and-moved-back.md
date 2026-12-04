@@ -3,7 +3,7 @@ title: "I Uninstalled Orca. Three Weeks Later, I Moved My Whole Workflow Back."
 description: "How I went from Codex Desktop to Claude, from Hermes bots to Orca bots, and why Orca went from a side experiment to where I spend 90% of my time."
 publishDate: 2026-12-05
 tags: ["orca", "ai-agents", "codex", "claude", "automation", "productivity"]
-draft: true
+draft: false
 socialImage: "../../assets/blog/i-uninstalled-orca-and-moved-back-social.png"
 ---
 
