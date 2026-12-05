@@ -4,7 +4,7 @@ description: "How I went from Codex Desktop to Claude, from Hermes bots to Orca 
 publishDate: 2026-12-04
 tags: ["orca", "ai-agents", "codex", "claude", "automation", "productivity"]
 draft: false
-socialImage: "../../assets/blog/i-uninstalled-orca-and-moved-back-social.png"
+socialImage: "../../assets/blog/i-uninstalled-orca-and-moved-back-social-v2.png"
 ---
 
 On 1 November I uninstalled Orca. Orca is an ADE, an agentic development environment. Think of it as an IDE, but built around AI coding agents instead of a code editor.
